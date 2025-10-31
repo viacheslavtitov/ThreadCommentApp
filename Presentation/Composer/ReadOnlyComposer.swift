@@ -15,8 +15,17 @@ struct ReadOnlyComposer: View {
     
     var body: some View {
         HStack(spacing: DesignTokens.bodyLineSpacing) {
-            Image(systemName: "photo.on.rectangle").imageScale(.large)
-                .foregroundStyle(.secondary)
+            if let img = viewModel.draftImage {
+                Image(uiImage: img)
+                    .resizable()
+                    .scaledToFit()
+                    .frame(width: 150, height: 150)
+                    .clipped()
+                    .clipShape(RoundedRectangle(cornerRadius: DesignTokens.smallCorner, style: .continuous))
+            } else {
+                Image(systemName: "photo.on.rectangle").imageScale(.large)
+                    .foregroundStyle(.secondary)
+            }
             Text(viewModel.draftText.isEmpty ? String(localized: "shareComment") : viewModel.draftText)
                 .font(DesignTokens.bodyFontSwiftUI())
                 .foregroundStyle(.secondary)

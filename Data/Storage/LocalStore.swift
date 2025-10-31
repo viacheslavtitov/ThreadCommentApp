@@ -46,6 +46,7 @@ final class LocalStore {
         guard let data = image.jpegData(compressionQuality: 0.9) else { return nil }
         let name = "\(UUID().uuidString).jpg"
         let url = baseDir.appendingPathComponent(name)
+        print("Trying to save image: \(url.absoluteString)")
         do {
             try data.write(to: url, options: .atomic)
             return name
@@ -56,12 +57,14 @@ final class LocalStore {
     }
 
     func loadImage(fileName: String) -> UIImage? {
+        print("Trying to load image: \(fileName)")
         let url = baseDir.appendingPathComponent(fileName)
         guard let data = try? Data(contentsOf: url) else { return nil }
         return UIImage(data: data)
     }
 
     func deleteImage(fileName: String) {
+        print("Delete image: \(fileName)")
         let url = baseDir.appendingPathComponent(fileName)
         try? fileManager.removeItem(at: url)
     }
