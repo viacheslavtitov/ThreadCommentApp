@@ -9,9 +9,11 @@ import SwiftUI
 
 @main
 struct CommentThreadAppApp: App {
+    @StateObject private var viewModel = ThreadViewModel(threadId: "demo-thread")
     var body: some Scene {
         WindowGroup {
-            ContentView()
+            ThreadScreen(viewModel: viewModel)
+                .onAppear { viewModel.loadInitial() }
         }
     }
 }
