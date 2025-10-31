@@ -44,7 +44,7 @@ struct CommentInputView: View {
                     set: { viewModel.draftText = $0; viewModel.persistDraft() }
                 ))
                 .placeholder(when: viewModel.draftText.isEmpty, alignment: .topLeading) {
-                    Text("Share a comment…")
+                    Text(String(localized: "shareComment"))
                         .font(DesignTokens.bodyFontSwiftUI())
                         .foregroundStyle(.secondary)
                         .padding(DesignTokens.cardComposerCorner)

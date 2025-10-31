@@ -6,7 +6,12 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		333D63572EB4B66B00802B13 /* Localizable.xcstrings in Resources */ = {isa = PBXBuildFile; fileRef = 333D63562EB4B66B00802B13 /* Localizable.xcstrings */; };
+/* End PBXBuildFile section */
+
 /* Begin PBXFileReference section */
+		333D63562EB4B66B00802B13 /* Localizable.xcstrings */ = {isa = PBXFileReference; lastKnownFileType = text.json.xcstrings; path = Localizable.xcstrings; sourceTree = "<group>"; };
 		334F28112EB3641900A3A01B /* CommentThreadApp.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = CommentThreadApp.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		334F28122EB3642200A3A01B /* CommentThreadApp-Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = "CommentThreadApp-Info.plist"; sourceTree = "<group>"; };
 /* End PBXFileReference section */
@@ -53,6 +58,7 @@
 		334F27CA2EB35C9F00A3A01B = {
 			isa = PBXGroup;
 			children = (
+				333D63562EB4B66B00802B13 /* Localizable.xcstrings */,
 				334F28122EB3642200A3A01B /* CommentThreadApp-Info.plist */,
 				334F27EA2EB3609800A3A01B /* Presentation */,
 				334F27E92EB3609300A3A01B /* Data */,
@@ -131,6 +137,7 @@
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				333D63572EB4B66B00802B13 /* Localizable.xcstrings in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -207,6 +214,7 @@
 				ONLY_ACTIVE_ARCH = YES;
 				SDKROOT = iphoneos;
 				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
 				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
 			};
 			name = Debug;
@@ -264,6 +272,7 @@
 				MTL_FAST_MATH = YES;
 				SDKROOT = iphoneos;
 				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_EMIT_LOC_STRINGS = YES;
 				VALIDATE_PRODUCT = YES;
 			};
 			name = Release;

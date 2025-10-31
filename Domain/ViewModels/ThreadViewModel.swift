@@ -32,9 +32,9 @@ final class ThreadViewModel: ObservableObject {
         var comments = store.loadComments()
         if comments.isEmpty {
             comments = [
-                Comment(author: "Alex", text: "Welcome to the thread!"),
-                Comment(author: "Sam", text: "This matches our iOS visual style."),
-                Comment(author: "You", text: "I'll add the scroll-to-bottom indicator.")
+                Comment(author: "Alex", text: "Hey man! How are you?"),
+                Comment(author: "Sarah", text: "How did you spend your weekend?"),
+                Comment(author: "You", text: "I'm doing well, thanks! Just finished a long run.")
             ]
             store.saveComments(comments)
         }

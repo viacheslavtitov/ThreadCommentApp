@@ -17,7 +17,7 @@ struct ReadOnlyComposer: View {
         HStack(spacing: DesignTokens.bodyLineSpacing) {
             Image(systemName: "photo.on.rectangle").imageScale(.large)
                 .foregroundStyle(.secondary)
-            Text(viewModel.draftText.isEmpty ? "Share a comment…" : viewModel.draftText)
+            Text(viewModel.draftText.isEmpty ? String(localized: "shareComment") : viewModel.draftText)
                 .font(DesignTokens.bodyFontSwiftUI())
                 .foregroundStyle(.secondary)
                 .lineLimit(1)

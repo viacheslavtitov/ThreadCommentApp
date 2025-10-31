@@ -37,7 +37,7 @@ struct ThreadScreen: View {
                 } label: {
                     HStack(spacing: DesignTokens.bodyLineSpacing) {
                         Image(systemName: "arrow.down.circle.fill").imageScale(.medium)
-                        Text("New comments").font(DesignTokens.bodyFontSwiftUI())
+                        Text(String(localized: "newComments")).font(DesignTokens.bodyFontSwiftUI())
                     }
                     .padding(.horizontal, DesignTokens.newCommentsIndicatorPadding)
                     .padding(.vertical, DesignTokens.newCommentsIndicatorPadding)
@@ -63,7 +63,6 @@ struct ThreadScreen: View {
         })) { wrapper in
             FullscreenImageViewer(image: wrapper.image)
         }
-        .navigationTitle("Comments")
         .onAppear { ImageCache.shared.resolver = viewModel.image(for:) }
     }
 }
